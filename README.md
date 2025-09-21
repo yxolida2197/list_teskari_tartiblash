@@ -1,0 +1,1 @@
+# list_teskari_tartiblash
